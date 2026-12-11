@@ -1,0 +1,25 @@
+{
+  "name": "Rauland Byggtjeneste AS",
+  "short_name": "Rauland",
+  "description": "Rauland Byggtjeneste AS gjør snekkerarbeid på hytter og i bygda i Rauland. Folk med lang erfaring i faget, sentralt plassert i Rauland.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e2b33",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
